@@ -1,8 +1,4 @@
----
-title: Broker
-description: Configure UIX Broker interactions and manage their configuration sources.
----
-# UIX Broker
+# UIX Broker - PREVIEW
 
 An interaction has a `realm`, a `listen` value, an interaction `anchor`, optional
 `rules`, and an ordered list of `directives`.
