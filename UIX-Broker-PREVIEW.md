@@ -18,8 +18,8 @@ uix_broker:
         composed: true
 ```
 
-See [Realms](./UIX-Broker-preview-‐-realms), [Interaction Anchors](./interaction-anchors.md),
-[Rules](./rules.md), and [Directives](./directives.md) for each part of an
+See [Realms](./UIX-Broker-preview-‐-realms), [Interaction Anchors](./UIX-Broker-preview-‐-anchors),
+[Rules](./UIX-Broker-preview-‐-rules), and [Directives](./UIX-Broker-preview-‐-directives) for each part of an
 interaction.
 
 ## Interaction options
