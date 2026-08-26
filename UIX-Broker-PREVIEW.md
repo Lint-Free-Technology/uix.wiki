@@ -1,5 +1,3 @@
-# UIX Broker - PREVIEW
-
 An interaction has a `realm`, a `listen` value, an interaction `anchor`, optional
 `rules`, and an ordered list of `directives`.
 
