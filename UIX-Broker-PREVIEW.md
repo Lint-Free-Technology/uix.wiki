@@ -32,7 +32,7 @@ uix_broker:
 - [Realms](./UIX-Broker-PREVIEW-‐-1.-realms) — browser events, keyboard shortcuts, and Home Assistant event-bus events.
 - [Interaction Anchors](./UIX-Broker-PREVIEW-‐-2.-interaction-anchors) — composed event-path and `select_tree` element selection.
 - [Rules](./UIX-Broker-PREVIEW-‐-3.-rules) — host-element, captured-data, event, and browser-identity matching.
-- [Directives](./UIX-Broker-PREVIEW-‐-4.-) — `block`, `property`, `event`, `call`, and Home Assistant actions.
+- [Directives](./UIX-Broker-PREVIEW-‐-4.-directives) — `block`, `property`, `event`, `call`, and Home Assistant actions.
 
 !!! note
     For browser-identity matching [Browser Mod ](https://github.com/thomasloven/hass-browser_mod)is required.
